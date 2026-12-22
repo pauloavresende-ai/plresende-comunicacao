@@ -1,0 +1,8 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=$HOME/public_html/comunicacao/
+    - /bin/mkdir -p $DEPLOYPATH
+    - /bin/cp index.html $DEPLOYPATH
+    - /bin/mkdir -p ${DEPLOYPATH}natal-2026
+    - /bin/cp natal-2026/fundo.jpg natal-2026/arvore.png natal-2026/logo.png natal-2026/email.html ${DEPLOYPATH}natal-2026/
