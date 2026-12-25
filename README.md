@@ -13,6 +13,7 @@ Segue a regra da PL Resende: **um serviço = um subdomínio = um repositório** 
 Em cada pasta:
 - `email.html`: versão para ver no browser (ligação «Abrir no browser»). É publicada.
 - `email-brevo.html`: versão para colar no Brevo, com a ligação obrigatória `{{ unsubscribe }}`. Não é publicada.
+- `email-egoi.html`: versão para colar na E-goi (Advanced Editor). Sem ligação de cancelamento própria, porque a E-goi acrescenta a sua no rodapé. Não é publicada.
 - Imagens (`fundo.jpg`, `logo.png`, etc.).
 
 ## Envio
