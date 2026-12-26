@@ -6,3 +6,7 @@ deployment:
     - /bin/cp index.html $DEPLOYPATH
     - /bin/mkdir -p ${DEPLOYPATH}natal-2026
     - /bin/cp natal-2026/fundo.jpg natal-2026/arvore.png natal-2026/logo.png natal-2026/email.html ${DEPLOYPATH}natal-2026/
+    # LP Resende: servido em comunicacao.lpresende.com (raiz public_html/comunicacao-lpresende)
+    - export LPPATH=$HOME/public_html/comunicacao-lpresende/
+    - /bin/mkdir -p ${LPPATH}natal-2026
+    - /bin/cp lp-resende/natal-2026/fundo.jpg lp-resende/natal-2026/arvore.png lp-resende/natal-2026/logo.png lp-resende/natal-2026/email.html ${LPPATH}natal-2026/

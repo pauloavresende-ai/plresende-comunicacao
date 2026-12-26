@@ -8,12 +8,17 @@ Segue a regra da PL Resende: **um serviço = um subdomínio = um repositório** 
 
 | Pasta | Assunto | Data de envio | Como foi enviado |
 |---|---|---|---|
-| `natal-2026/` | Boas Festas da PL Resende | dezembro de 2026 | Brevo (plano gratuito) |
+| `natal-2026/` | Boas Festas da PL Resende | dezembro de 2026 | E-goi |
+| `lp-resende/natal-2026/` | Feliz Natal e um Bom Ano de 2027 (LP Resende) | dezembro de 2026 | E-goi |
 
 Em cada pasta:
 - `email.html`: versão para ver no browser (ligação «Abrir no browser»). É publicada.
 - `email-brevo.html`: versão para colar no Brevo, com a ligação obrigatória `{{ unsubscribe }}`. Não é publicada.
 - Imagens (`fundo.jpg`, `logo.png`, etc.).
+
+## LP Resende
+
+Os emails da **LP Resende** (Contabilidade e Assessoria) ficam em `lp-resende/` e são publicados em **comunicacao.lpresende.com** (raiz `public_html/comunicacao-lpresende`, mesmo cPanel). O `.cpanel.yml` copia-os para lá no mesmo deploy. Cores e letra da LP Resende: verde `#358D8A`, verde escuro `#1F5E5C`, dourado `#F4CF7A`, letra Montserrat. Assinatura «A equipa da LP Resende», sem o slogan da PL Resende.
 
 ## Envio
 
